@@ -1,0 +1,14 @@
+- As a legal expert, I want to develop a privacy policy that outlines how user data is collected and used. 
+           - Assigned to Nikhil, Deadline - 23th March
+- As an analytics expert, I want to set up Google Analytics on the website to track website traffic and user behavior.
+           -  Assigned to Sassank, Deadline - 23th March
+- As a user, I want to be able to easily navigate the website and find the information I need.
+           - Assigned to Nikhil, Deadline - 22nd March
+- As a web developer, I want to design and develop a website with a user-friendly interface and responsive design.
+           -  Assigned to Sassank, Deadline - 22nd March
+- As a content creator, I want to regularly update educational content to ensure that it remains relevant and accurate.
+           - Assigned to Nikhil, Deadline - 22nd March
+- As a web developer, I want to conduct user testing to identify areas for improvement in content and user experience.
+           -  Assigned to Sassank, Deadline - 22nd March
+- As a web developer, I want to regularly update website features to improve user experience and website performance.
+           - Assigned to Nikhil, Deadline - 22nd March
