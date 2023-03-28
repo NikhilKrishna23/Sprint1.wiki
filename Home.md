@@ -1,1 +1,1 @@
-Welcome to the Sprint1 wiki!
+Please find further pages on project documentation
